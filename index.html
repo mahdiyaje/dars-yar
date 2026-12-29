@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202B40">
+  <title>درس‌یار | سامانه آموزشی</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <main class="login-shell" id="loginView">
+      <section class="login-card">
+        <div class="brand-mark">د</div>
+        <p class="eyebrow">سامانه یکپارچه آموزشی</p>
+        <h1>درس‌یار</h1>
+        <p class="muted">ورود به فضای آموزشی مدرسه</p>
+        <form id="loginForm">
+          <label for="username">نام کاربری</label>
+          <input id="username" autocomplete="username" placeholder="نام کاربری را وارد کنید" required>
+          <label for="password">رمز عبور</label>
+          <input id="password" type="password" autocomplete="current-password" placeholder="رمز عبور را وارد کنید" required>
+          <button class="primary full" type="submit">ورود به سامانه</button>
+          <p class="error" id="loginError" role="alert"></p>
+        </form>
+
+      </section>
+    </main>
+    <div id="dashboardView" class="hidden"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
